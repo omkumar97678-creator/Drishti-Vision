@@ -1,0 +1,6 @@
+{
+  "name": "DRISHTI VISION",
+  "description": "A high-performance voice-first AI marketing co-pilot with dark futuristic glassmorphism.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
